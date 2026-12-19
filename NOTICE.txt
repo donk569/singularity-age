@@ -1,0 +1,3 @@
+﻿SINGULARITY · THE AGE OF INTELLIGENCE
+The game includes Three.js and its examples (MIT, three-license.txt), meshoptimizer decoder (MIT, meshopt-license.txt), Manrope (SIL OFL, manrope-license.txt), and GSAP by GreenSock under the Standard License (https://gsap.com/standard-license). HDR environment from Blender Studio Lights by Greg Zaal, CC0 (hdri.txt).
+All game saves stay in your browser. No player account or analytics. The web host serves static files and may keep request logs.
